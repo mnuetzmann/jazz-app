@@ -1,6 +1,7 @@
 """Announcer scripts. The server writes the words, so the browser can never
 make the (paid) voice say arbitrary text. Lines only use library facts
 (style names, and the details in tracks.csv), never invented history."""
+import os
 import random
 import re
 from collections import deque
@@ -182,8 +183,28 @@ def _style_text(style, lead):
     return "jazz" if any(w in lead.lower() for w in words) else style
 
 
-def _intro(track, style, previous=None):
-    global _intros_since_remark
+# How many different wordings a song (and a "That was <song>" lead-in) may have before saved ones are reused.
+# Until then each play can add a new wording, as before; after that the saved ones are picked again.
+CORE_VARIANTS = int(os.environ.get("INTRO_VARIANTS", 3))
+LEAD_VARIANTS = int(os.environ.get("LEAD_VARIANTS", 2))
+_last_saved = {}  # the saved wording last reused, per kind, so it is not repeated back to back
+
+
+def has_lead(text):
+    """Does this saved introduction open with a 'That was <previous song>' lead-in?"""
+    for b in BACK:
+        prefix, _, suffix = b.partition("{prev}")
+        if (prefix and text.startswith(prefix)) or (not prefix and suffix and suffix in text):
+            return True
+    return False
+
+
+def has_remark(text):
+    return any(text.endswith(r) for r in REMARKS)
+
+
+def _core_options(track, style):
+    """[(template, text)]: the introductions that can truthfully be said about this song."""
     instruments = [i.strip() for i in track.get("instruments", "").split(",") if i.strip()]
     lead = " and ".join(instruments[:2])
     moods = [m.strip() for m in track.get("mood", "").split(",") if m.strip()]
@@ -199,25 +220,69 @@ def _intro(track, style, previous=None):
     if artist:
         usable += INTRO_REAL + (INTRO_REAL_ALBUM if album else [])
     if not usable:
-        core = "Here's {title}.".format(title=track["title"])
-    else:
-        core = _pick("intro", usable).format(
-            title=track["title"], style=_style_text(style, lead), lead=lead,
-            Lead=lead[:1].upper() + lead[1:],
-            a_mood=_a(moods[0]) if moods else "", pace=pace, Pace=pace[:1].upper() + pace[1:],
-            artist=artist, album=album,
-        )
+        return [("Here's {title}.", "Here's {title}.".format(title=track["title"]))]
+    fields = dict(
+        title=track["title"], style=_style_text(style, lead), lead=lead, Lead=lead[:1].upper() + lead[1:],
+        a_mood=_a(moods[0]) if moods else "", pace=pace, Pace=pace[:1].upper() + pace[1:], artist=artist, album=album,
+    )
+    return [(t, t.format(**fields)) for t in usable]
+
+
+def _choose(options, saved, variants, kind):
+    """Pick one wording from [(template, text)]. With saved=None any wording may be chosen (a new one each time).
+    Otherwise: until `variants` wordings are saved, choose a wording that is not saved yet; after that, reuse a
+    saved one (not the one reused last time)."""
+    if saved is None:
+        template = _pick(kind, [t for t, _ in options])
+        return dict(options)[template], []
+    unseen = [(t, x) for t, x in options if x not in saved]
+    if unseen and len(saved) < variants:
+        template = _pick(kind, [t for t, _ in unseen])
+        return dict(unseen)[template], list(saved)
+    if saved:
+        choices = [s for s in saved if s != _last_saved.get(kind)] or list(saved)
+        _last_saved[kind] = random.choice(choices)
+        _recent_groups.append(_groups(_last_saved[kind]))
+        return _last_saved[kind], list(saved)
+    template = _pick(kind, [t for t, _ in options])  # nothing saved and nothing new: any wording
+    return dict(options)[template], []
+
+
+def intro_parts(track, style, previous=None, pools=None):
+    """An introduction as pieces: [{"piece": "lead"|"core"|"remark", "text": ..., "fallbacks": [saved wordings]}].
+    pools = {"core": [wordings saved for this song], "lead": [wordings saved for this previous title]} limits how many
+    different wordings are made (see CORE_VARIANTS); None means no limit."""
+    global _intros_since_remark
+    pools = pools or {}
+    core, core_saved = _choose(_core_options(track, style), pools.get("core"), CORE_VARIANTS, "intro")
     parts = []
     back = bool(previous) and random.random() < 0.45
     if back:
-        parts.append(_pick("back", BACK).format(prev=previous["title"]))
-    parts.append(core)
+        options = [(b, b.format(prev=previous["title"])) for b in BACK]
+        text, saved = _choose(options, pools.get("lead"), LEAD_VARIANTS, "back")
+        parts.append({"piece": "lead", "text": text, "fallbacks": saved})
+    parts.append({"piece": "core", "text": core, "fallbacks": core_saved})
     # A short atmospheric remark now and then: never twice within three introductions.
     _intros_since_remark += 1
     if _intros_since_remark >= 3 and random.random() < (0.1 if back else 0.3):
-        parts.append(_pick("remark", REMARKS))
+        parts.append({"piece": "remark", "text": _pick("remark", REMARKS), "fallbacks": []})
         _intros_since_remark = 0
-    return " ".join(parts)
+    return parts
+
+
+def _intro(track, style, previous=None):
+    return " ".join(p["text"] for p in intro_parts(track, style, previous))
+
+
+def intro_context(body, categories):
+    """(track, style, the song that just finished) for an introduction request, or None."""
+    cat = next((c for c in categories if c["id"] == body.get("category")), None)
+    track = cat and next((t for t in cat["tracks"] if t["url"] == body.get("url")), None)
+    if not track:
+        return None
+    # the song that just finished may be from another style (Shuffle, Auto and playlists mix them)
+    previous = next((t for c in categories for t in c["tracks"] if t["url"] == body.get("previous")), None)
+    return track, cat, previous
 
 
 def _join(items):
@@ -253,11 +318,6 @@ def build_text(body, categories):
             return None
         return _pick("hour", hour_texts(hour))
     if kind == "intro":
-        cat = next((c for c in categories if c["id"] == body.get("category")), None)
-        track = cat and next((t for t in cat["tracks"] if t["url"] == body.get("url")), None)
-        if not track:
-            return None
-        # the song that just finished may be from another style (Shuffle, Auto and playlists mix them)
-        previous = next((t for c in categories for t in c["tracks"] if t["url"] == body.get("previous")), None)
-        return _intro(track, cat["label"], previous)
+        ctx = intro_context(body, categories)
+        return _intro(ctx[0], ctx[1]["label"], ctx[2]) if ctx else None
     return None

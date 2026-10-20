@@ -43,6 +43,20 @@ List several in `.env` as `ELEVENLABS_VOICES=Name:voice_id, Name:voice_id` (find
 on the start screen and in the controls; the choice is remembered in the browser and applies
 from the next announcement.
 
+## Keeping the Mac awake
+
+The Mac is the music server, so if it idles to sleep (macOS defaults to about a minute without sound), a player on
+another device (a Chromebook, a phone) runs out of music at the end of the song and nothing plays until someone
+wakes the Mac. The server therefore runs macOS's `caffeinate -i` **while any page of the app is open** (a player or
+the phone remote). It stops the Mac idling to sleep; the screen can still turn off. It is tied to the server's
+process, so it ends when the server does, and it lets go a couple of minutes after the last page closes. The server
+prints a line when it starts and stops holding.
+
+- `KEEP_AWAKE=0 python3 server.py` turns it off; `KEEP_AWAKE_GRACE=<seconds>` changes the wait (default 120).
+- It does not keep a MacBook awake with the lid closed (that needs power and an external display), and it does not
+  change any Energy settings.
+- `pmset -g log | grep -E " Sleep | Wake "` shows when the Mac slept and woke, with the reason ("Idle Sleep").
+
 ## Casting to the TV
 
 Chromecast can't hear you, so the mic stays on the device running the player.
@@ -70,6 +84,22 @@ key, or use the phone remote and the controls and caption appear for a few secon
   songs' covers (blurred) as the background.
 - **Timings** are constants at the top of `public/stage.js` (`IMAGE_SECONDS`,
   `CAPTION_SECONDS`, `FEATURE_SECONDS`; set `FEATURE_SECONDS = 0` to turn the big cover off).
+
+## Introductions are built from reusable pieces
+
+A whole introduction ("That was X. Here's Y, from Z. Take your time.") almost never repeats, so saving each one as a clip
+saved almost nothing. Now it is made of up to three short clips, each saved and reused on its own, and joined into one
+announcement before it reaches the player:
+
+- a lead-in "That was <song>." (a couple of wordings per previous song),
+- the song's own introduction (a few wordings per song), and
+- an occasional remark (seven in all).
+
+Until a song has its few wordings, each play can add a new one, so it sounds as varied as before; after that the saved
+wordings are reused and nothing new is generated. `INTRO_VARIANTS` (default 3) and `LEAD_VARIANTS` (default 2) set how many
+wordings are kept; lower numbers cost less to fill in. `INTRO_PIECES=0` turns this off (whole clips, as before). If the
+voice is down, a saved wording of the song's introduction still plays. The server's terminal prints a `voiced ...` line for each new clip it makes, and an
+`intro (all saved, no cost)` line when an introduction needed nothing new.
 
 ## When the announcer can't speak
 

@@ -285,6 +285,14 @@ def _pause(err):
             print(f"[announcer] {err.code}: {err} (pausing voice requests for {seconds // 60 or 1} min)", file=sys.stderr, flush=True)
 
 
+def clip_path(text, voice=None):
+    """Where the clip for this text, voice and model is (or would be) saved. Exists once it has been made."""
+    _, voice_id = resolve_voice(voice)
+    model_id = _setting("ELEVENLABS_MODEL_ID", "eleven_multilingual_v2")
+    key = hashlib.sha256(f"{voice_id}|{model_id}|{text.strip()}".encode()).hexdigest()[:24]
+    return CACHE / f"{key}.mp3"
+
+
 def speak(text, voice=None, meta=None):
     """Return the path of an MP3 of `text` in the named voice (cached). `meta` says what the
     clip is ({"kind": ..., "category": ..., "url": ...}) so it can be found again later."""
@@ -293,8 +301,8 @@ def speak(text, voice=None, meta=None):
         raise TTSError("Nothing to say.")
     _, voice_id = resolve_voice(voice)
     model_id = _setting("ELEVENLABS_MODEL_ID", "eleven_multilingual_v2")
-    key = hashlib.sha256(f"{voice_id}|{model_id}|{text}".encode()).hexdigest()[:24]
-    out = CACHE / f"{key}.mp3"
+    out = clip_path(text, voice)
+    key = out.stem
     if out.is_file():
         if meta:
             record_clip(key, voice_id, model_id, text, meta)
@@ -317,6 +325,34 @@ def speak(text, voice=None, meta=None):
     record_clip(key, voice_id, model_id, text, meta)
     threading.Thread(target=_report, args=(text, meta, headers), daemon=True).start()
     return out
+
+
+_BITRATES = [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320, 0]
+_SAMPLERATES = [44100, 48000, 32000, 0]
+
+
+def _audio_frames(b):
+    """One clip's audio only: without its ID3v2 header, ID3v1 tail and leading Xing/Info frame, so clips of the
+    same format (ElevenLabs gives MPEG-1 Layer III, 128 kbps, 44.1 kHz) can simply be placed one after another."""
+    if b[:3] == b"ID3":
+        b = b[10 + (((b[6] & 127) << 21) | ((b[7] & 127) << 14) | ((b[8] & 127) << 7) | (b[9] & 127)):]
+    if len(b) >= 128 and b[-128:-125] == b"TAG":
+        b = b[:-128]
+    if len(b) > 4 and b[0] == 0xFF and (b[1] & 0xE0) == 0xE0 and ((b[1] >> 3) & 3) == 3 and ((b[1] >> 1) & 3) == 1:
+        bitrate, rate = _BITRATES[b[2] >> 4], _SAMPLERATES[(b[2] >> 2) & 3]
+        if bitrate and rate:
+            length = 144 * bitrate * 1000 // rate + ((b[2] >> 1) & 1)
+            if b"Xing" in b[:length] or b"Info" in b[:length]:
+                b = b[length:]
+    return b
+
+
+def join_mp3(paths):
+    """The clips at `paths`, one after another, as a single MP3 (plays as one announcement)."""
+    paths = list(paths)
+    if len(paths) == 1:
+        return Path(paths[0]).read_bytes()
+    return b"".join(_audio_frames(Path(p).read_bytes()) for p in paths)
 
 
 def list_voices():

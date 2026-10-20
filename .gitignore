@@ -9,3 +9,4 @@ __pycache__/
 music/**/*.mp3
 music/**/*.m4a
 music/**/*.wav
+audition/

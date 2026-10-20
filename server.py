@@ -6,6 +6,7 @@ import mimetypes
 import os
 import queue
 import re
+import shutil
 import socket
 import subprocess
 import sys
@@ -16,6 +17,7 @@ from urllib.parse import quote, unquote, urlsplit
 
 import announcer
 import fallback
+import pieces
 import tracks
 import tts
 
@@ -29,6 +31,54 @@ IMAGE_EXT = {".jpg", ".jpeg", ".png", ".webp", ".avif", ".gif"}
 
 listeners = []
 listeners_lock = threading.Lock()
+
+
+class KeepAwake:
+    """Keeps this Mac from going to sleep while any page of the app is open (a player, or the phone remote).
+
+    The Mac is the music server: if it idles to sleep (the default is 1 minute without sound) nothing can be
+    served, so a player on another device runs out of music at the end of the song. macOS's own `caffeinate -i`
+    stops the idle sleep (the screen may still turn off). It is tied to this server's process, so it ends when
+    the server does, and it lets go a couple of minutes after the last page closes.
+    Turn it off with KEEP_AWAKE=0; KEEP_AWAKE_GRACE=<seconds> changes the wait before letting go."""
+
+    def __init__(self):
+        self.enabled = os.environ.get("KEEP_AWAKE", "1") != "0" and shutil.which("caffeinate") is not None
+        self.grace = float(os.environ.get("KEEP_AWAKE_GRACE", 120))
+        self.proc = None
+        self.timer = None
+        self.lock = threading.Lock()
+
+    def clients_changed(self):
+        if not self.enabled:
+            return
+        with self.lock:
+            if self.timer:
+                self.timer.cancel()
+                self.timer = None
+            if len(listeners) > 0:
+                if self.proc is None or self.proc.poll() is not None:
+                    self.proc = subprocess.Popen(
+                        ["caffeinate", "-i", "-w", str(os.getpid())],
+                        stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                    )
+                    print("[awake] a page is open: keeping this Mac from idle-sleeping (caffeinate)", flush=True)
+            else:
+                self.timer = threading.Timer(self.grace, self._release)
+                self.timer.daemon = True
+                self.timer.start()
+
+    def _release(self):
+        with self.lock:
+            if len(listeners) > 0:  # someone connected again while this was waiting
+                return
+            if self.proc and self.proc.poll() is None:
+                self.proc.terminate()
+                print("[awake] no page open: this Mac may sleep again", flush=True)
+            self.proc = None
+
+
+keep_awake = KeepAwake()
 
 
 def broadcast(message):
@@ -347,23 +397,30 @@ class Handler(BaseHTTPRequestHandler):
             broadcast(body)
             return self.send_json({"ok": True})
         categories = scan_library()
-        text = announcer.build_text(body, categories)
-        if not text:
-            return self.send_json({"error": "unknown announcement"}, 400)
-        meta = {"kind": body.get("kind"), "category": body.get("category"), "url": body.get("url")}
-        if body.get("kind") == "hour":
-            meta["hour"] = str(body.get("hour"))  # as text, so hour 0 (midnight) is not dropped as "empty"
+        kind = body.get("kind")
         used = None
         try:
-            clip = tts.speak(text, body.get("voice"), meta)
+            if kind == "intro" and pieces.ENABLED:
+                # built from reusable clips (a lead-in, the song's introduction, a remark), joined into one
+                audio = pieces.intro_audio(body, categories)
+            else:
+                text = announcer.build_text(body, categories)
+                if not text:
+                    return self.send_json({"error": "unknown announcement"}, 400)
+                meta = {"kind": kind, "category": body.get("category"), "url": body.get("url")}
+                if kind == "hour":
+                    meta["hour"] = str(body.get("hour"))  # as text, so hour 0 (midnight) is not dropped as "empty"
+                audio = tts.speak(text, body.get("voice"), meta).read_bytes()
+        except LookupError:
+            return self.send_json({"error": "unknown announcement"}, 400)
         except tts.TTSError as e:
             # The voice is unavailable (credits, network, key). Play a saved clip that is still true
             # for this moment; if there is none, the player skips the announcement and the music goes on.
-            clip = fallback.pick(body.get("kind"), body, body.get("voice"), categories)
+            clip = fallback.pick(kind, body, body.get("voice"), categories)
             if not clip:
                 return self.send_json({"error": e.friendly, "code": e.code}, 503)
+            audio = clip.read_bytes()
             used = e.code
-        audio = clip.read_bytes()
         self.send_response(200)
         self.send_header("Content-Type", "audio/mpeg")
         self.send_header("Content-Length", str(len(audio)))
@@ -377,6 +434,7 @@ class Handler(BaseHTTPRequestHandler):
         q = queue.Queue()
         with listeners_lock:
             listeners.append(q)
+        keep_awake.clients_changed()  # a page is open: keep the Mac awake
         self.send_response(200)
         self.send_header("Content-Type", "text/event-stream")
         self.send_header("Cache-Control", "no-cache")
@@ -394,6 +452,7 @@ class Handler(BaseHTTPRequestHandler):
         finally:
             with listeners_lock:
                 listeners.remove(q)
+            keep_awake.clients_changed()  # the last page closed: let go after a grace period
 
     def serve_file(self, file, audio_only=False):
         if not file or not file.is_file():
@@ -477,6 +536,7 @@ if __name__ == "__main__":
     print(f"Player (open on this Mac, cast this tab): http://localhost:{PORT}")
     print(f"Phone remote (same Wi-Fi):               http://{lan_ip()}:{PORT}/remote")
     print(f"Music folder: {MUSIC}")
+    print("Keep awake: " + ("on while a page is open (set KEEP_AWAKE=0 to turn off)" if keep_awake.enabled else "off"))
     try:
         server.serve_forever()
     except KeyboardInterrupt:

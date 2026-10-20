@@ -35,6 +35,7 @@ let askPrefetch = null;
 let plan = null; // the set being played: { cat, queue, intros }
 let trackSeq = 0;
 let introActive = false;
+let trackStartedAt = 0; // when the current song was started (for the watchdog below)
 
 const shuffle = (a) => a.map((v) => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map((p) => p[1]);
 const label = (c) => c.label;
@@ -353,6 +354,7 @@ async function nextTrack() {
   recentGroups = recentGroups.slice(-60);
   audio.src = t.url;
   stage.feature();
+  trackStartedAt = Date.now();
   audio.play().catch((e) => {
     if (e.name === 'AbortError') return; // a newer track replaced this one
     $('heard').textContent = e.name === 'NotAllowedError'
@@ -688,3 +690,14 @@ document.addEventListener('controlsfaded', () => {
   if (el && settings.contains(el)) el.blur();
   setSettings(false);
 });
+
+// ---- a safety net: if the music is stopped underneath the player --------------------------------------
+// A Bluetooth speaker reconnecting, the Mac waking from sleep or the browser pausing the page can stop the song
+// without the player knowing. If nobody paused it, pick up where it left off (or move on if it had finished).
+function watchdogTick() {
+  if (phase !== 'playing' || introActive || $('pause').textContent === 'Resume' || !audio.src) return;
+  if (Date.now() - trackStartedAt < 10000) return; // a song is still starting up
+  if (audio.ended) return nextTrack();             // the "ended" event was missed
+  if (audio.paused) audio.play().catch(() => {});
+}
+setInterval(watchdogTick, 5000);

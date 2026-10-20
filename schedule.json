@@ -66,6 +66,14 @@
     "Bedtime Collection/Moonbeam_Lullabies",
     "Bedtime Collection/Starlight_Serenades"
    ]
+  },
+  {
+   "name": "Christmas",
+   "pick": [
+    "Christmas/Bing Crosby",
+    "Christmas/Frank Sinatra",
+    "Christmas/Rod Stewart"
+   ]
   }
  ]
 }
