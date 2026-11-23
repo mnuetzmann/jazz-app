@@ -3959,5 +3959,1779 @@
 "piece": "core",
 "category": "WWII_Big_Band/Benny_Goodman",
 "url": "/music/WWII_Big_Band/Benny_Goodman/Sweet%20Lorraine%20(alt).mp3"
+},
+"6f80b3633620595e334449b3": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's All I Do Is Dream, from Benny Goodman.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/All%20I%20Do%20Is%20Dream.mp3"
+},
+"7c52c0f9009235b25aae9c37": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, Contrasts. That's All Star Alumni Orchestra; Bobby Byrne.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Tommy_Dorsey",
+"url": "/music/WWII_Big_Band/Tommy_Dorsey/Contrasts.mp3"
+},
+"c0eb0a2c28434c49a25444d8": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's The Last Dance at Midnight.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Moonlight_Orchestra",
+"url": "/music/WWII_Big_Band/Moonlight_Orchestra/The%20Last%20Dance%20at%20Midnight%20(1).mp3"
+},
+"13b587d5ca72004e35a3f8ee": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That was Moonlight Over Manhattan.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Moonlight Over Manhattan"
+},
+"b2049e419a973b348984f89f": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Whispers Beneath the Stars.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Moonlight_Orchestra",
+"url": "/music/WWII_Big_Band/Moonlight_Orchestra/Whispers%20Beneath%20the%20Stars.mp3"
+},
+"47b86655e611f3461cf70e42": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's A Serenade for Evelyn.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Moonlight_Orchestra",
+"url": "/music/WWII_Big_Band/Moonlight_Orchestra/A%20Serenade%20for%20Evelyn%20(1).mp3"
+},
+"0f103dfd41844d3c764ef3b0": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to Silver Clouds and Satin.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Silver Clouds and Satin"
+},
+"9c26f28f162ed3480f0290f0": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's When the Streetlights Glow.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Moonlight_Orchestra",
+"url": "/music/WWII_Big_Band/Moonlight_Orchestra/When%20the%20Streetlights%20Glow.mp3"
+},
+"33d1b76a6df0dbb4b044dc3b": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "We've had some beautiful music tonight. What are you in the mood for next? Perhaps Glenn Miller, Savoy Swing, or Count Basie. Or just tell me what you see on the screen.",
+"kind": "ask"
+},
+"36492a72c4970ec2300f5326": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, The Nearness of You (feat. Ray Eberle). That's Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/The%20Nearness%20of%20You%20(feat.%20Ray%20Eberle).mp3"
+},
+"75cd022d90dedf44c0b0e386": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is Begin The Beguine, from Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Begin%20The%20Beguine.mp3"
+},
+"d0c0fcbba033e33f933e1cc9": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Glenn Miller and His Orchestra with In The Mood.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/In%20The%20Mood.mp3"
+},
+"639aa7eb41430449d710d6cc": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That was Danny Boy.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Danny Boy"
+},
+"80404bbc61e346525b90fbcd": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's (There'll Be Bluebirds Over) The White Cliffs of Dover, from Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/The%20White%20Cliffs%20of%20Dover.mp3"
+},
+"30ac16b7b831f327c551fbb0": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to Moonlight Serenade.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Moonlight Serenade"
+},
+"982c38d2f35455129c2602c4": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, A String Of Pearls, by Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/A%20String%20Of%20Pearls.mp3"
+},
+"34cdbb25fa7c805b30e99b4c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That one was A Nightingale Sang in Berkeley Square.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "A Nightingale Sang in Berkeley Square"
+},
+"34cd16f69ff7d8d31ac36d07": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Glenn Miller and His Orchestra, with My Blue Heaven.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/My%20Blue%20Heaven.mp3"
+},
+"2256ab805c56e7c6aae59e5f": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Rhapsody in Blue, from Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Rhapsody%20in%20Blue.mp3"
+},
+"75b1634644ef1978ae407e6c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, We Can Live on Love, by Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/We%20Can%20Live%20on%20Love.mp3"
+},
+"fd1fcfcf25e219fe7a5b7ddc": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to American Patrol.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "American Patrol"
+},
+"2e6ea7d30f3006304fcc2e0c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, Sunrise Serenade. That's Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Sunrise%20Serenade.mp3"
+},
+"40f5850dd2e1cec0970b52a6": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Nothing but easy listening from here.",
+"kind": "intro_remark",
+"piece": "remark"
+},
+"0564953c05d3f840378195f6": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "The Woodpecker Song, just now, on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "The Woodpecker Song"
+},
+"8b4003180c9c4150665942b1": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Glenn Miller and His Orchestra, with Elmer's Tune.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Elmer's%20Tune.mp3"
+},
+"f8e89208c19a363b382b62cc": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to I Dreamt I Dwelt in Harlem.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "I Dreamt I Dwelt in Harlem"
+},
+"207fd3ed683faeeeed46a60e": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, Bugle Call Rag. That's Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Bugle%20Call%20Rag.mp3"
+},
+"f8a078657d18c69216d32603": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That one was Tuxedo Junction.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Tuxedo Junction"
+},
+"caab34f48cc5731b9fb7d68f": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Moonlight Cocktail, just now, on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Moonlight Cocktail"
+},
+"1d53b8d35a3630c2e28b6312": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, Perfidia, by Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Perfidia.mp3"
+},
+"93c9e0ca00b3fb549398c14e": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, Don't Sit Under the Apple Tree (With Anyone Else But Me). That's Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Don't%20Sit%20Under%20the%20Apple%20Tree%20(With%20Anyone%20Else%20But%20Me).mp3"
+},
+"f1073446675164018bedb7f4": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That one was You and I.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "You and I"
+},
+"8470e0340d147694b69e8595": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, Chattanooga Choo Choo, by Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Chattanooga%20Choo%20Choo.mp3"
+},
+"4b32f5a77f545271b3fab1ba": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to The Man with the Mandolin.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "The Man with the Mandolin"
+},
+"b3623d018d845d0698ef69b1": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Glenn Miller and His Orchestra, with Glen Island Special.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Glen%20Island%20Special.mp3"
+},
+"301ad9b1433284d38830ced4": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Glenn Miller and His Orchestra with The Woodpecker Song.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/The%20Woodpecker%20Song.mp3"
+},
+"44a5e7e2d1d774437976a8d2": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Jumpin  at Half Past Nine.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Savoy_Swing",
+"url": "/music/WWII_Big_Band/Savoy_Swing/Jumpin_%20at%20Half%20Past%20Nine%20(1).mp3"
+},
+"f7c56ae0a20ae454a10257ef": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "So, where to next? I have Glenn Miller, Tommy Dorsey, or Victory Swing, and plenty more on the screen. Or say the word, and I'll stay right here.",
+"kind": "ask"
+},
+"41d101f2a5985ecccbdc17ca": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's A Pocketful of Moonlight.",
+"kind": "intro",
+"piece": "core",
+"category": "Bedtime Collection/Moonbeam_Lullabies",
+"url": "/music/Bedtime%20Collection/Moonbeam_Lullabies/A%20Pocketful%20of%20Moonlight%20(1).mp3"
+},
+"907f8c58b676946041a359f2": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Ah, Moonbeam Lullabies. Good choice. Here we go.",
+"kind": "chosen",
+"category": "Bedtime Collection/Moonbeam_Lullabies"
+},
+"5a7e9ce97936040206fbac2a": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That one was Moonlight Cocktail.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Moonlight Cocktail"
+},
+"156476ccb3527811e3d23cbb": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, A String Of Pearls. That's Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/A%20String%20Of%20Pearls.mp3"
+},
+"abdde503ddc5482de0497aba": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "The Lady's In Love with You, just now, on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "The Lady's In Love with You"
+},
+"f15b051a2cade623f7d4bf0d": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Glenn Miller and His Orchestra, with Danny Boy.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Danny%20Boy.mp3"
+},
+"a3d8458570e5bd31beba91e9": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That was Don't Sit Under the Apple Tree (With Anyone Else But Me), here on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Don't Sit Under the Apple Tree (With Anyone Else But Me)"
+},
+"6aab87112b93396422097e71": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Glenn Miller and His Orchestra with I Dreamt I Dwelt in Harlem.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/I%20Dreamt%20I%20Dwelt%20in%20Harlem.mp3"
+},
+"773de44a3d15ed25f1099c79": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Glenn Miller and His Orchestra, with Chattanooga Choo Choo.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Chattanooga%20Choo%20Choo.mp3"
+},
+"a2bdcc9d4f37be0efed46e9f": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Begin The Beguine, just now, on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Begin The Beguine"
+},
+"4455605f194ecd92ab63732f": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is Tuxedo Junction, from Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Tuxedo%20Junction.mp3"
+},
+"4956827fe52c3d2c311850bb": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That one was Moonlight Serenade.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Moonlight Serenade"
+},
+"a0dd958881768918f24369a8": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Glenn Miller and His Orchestra, with Pennsylvania 6-5000.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Pennsylvania%206-5000.mp3"
+},
+"2003957d257fa14d2fe444b6": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, You and I. That's Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/You%20and%20I.mp3"
+},
+"b6ad399095f9787066922c0c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, (There'll Be Bluebirds Over) The White Cliffs of Dover, by Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/The%20White%20Cliffs%20of%20Dover.mp3"
+},
+"fa23911b226a968a6c0b349b": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is In The Mood, from Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/In%20The%20Mood.mp3"
+},
+"05dbe6f3d3b449908a58e40f": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Pour yourself something nice.",
+"kind": "intro_remark",
+"piece": "remark"
+},
+"4f2dc60cfe0baf69213ba081": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Glenn Miller and His Orchestra with Perfidia.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Perfidia.mp3"
+},
+"66ade0bab734f531783f5839": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Sunrise Serenade, from Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Sunrise%20Serenade.mp3"
+},
+"0b9481a420febf8289e26176": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Runnin' Wild, just now, on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Runnin' Wild"
+},
+"b53e897c2011f1823b1fe4ac": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, At Last, by Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/At%20Last.mp3"
+},
+"b62b9862b00177029978d358": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Well now, that was a lovely stretch. Where shall we go from here? Victory Swing, Savoy Swing, or Count Basie, or anything else on the screen. Or I can keep things just as they are.",
+"kind": "ask"
+},
+"4bf64f650b737141073fb590": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "I'll pick one for you. Let's try Benny Goodman.",
+"kind": "auto",
+"category": "WWII_Big_Band/Benny_Goodman"
+},
+"edd0020a699e55f82383a7aa": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is Stealin' Apples, from Benny Goodman.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/Stealin'%20Apples.mp3"
+},
+"cc5d2929a6aea8b95d228c92": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's The Missouri Moonlight Blues.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Kansas_City_Swing",
+"url": "/music/WWII_Big_Band/Kansas_City_Swing/The%20Missouri%20Moonlight%20Blues.mp3"
+},
+"485fbd53df1381cab6ada51e": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "So, where to next? I have Glenn Miller, Benny Goodman, or Moonlight Orchestra, and plenty more on the screen. Or say the word, and I'll stay right here.",
+"kind": "ask"
+},
+"6278d25f8baee5aeadd972fd": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Benny Goodman. Coming right up.",
+"kind": "chosen",
+"category": "WWII_Big_Band/Benny_Goodman"
+},
+"009b37314e5fcb64b61130a6": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, I Know That You Know, by Benny Goodman.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/I%20Know%20That%20You%20Know.mp3"
+},
+"79b16e468aa4973e91d70a51": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is I Cried For You, from Benny Goodman.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/I%20Cried%20For%20You.mp3"
+},
+"37c885045742e0ca629a0663": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Body And Soul, from Benny Goodman.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/Body%20And%20Soul.mp3"
+},
+"8591485bcdbb0da2d6abe6d4": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That was Get Happy, here on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Get Happy"
+},
+"5ea1fd988d33f04aa67c6c30": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is 'S Wonderful, from Benny Goodman.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/'S%20Wonderful.mp3"
+},
+"808ae88af8bfa8d3235b457c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, Happy Blues, by Benny Goodman.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/Happy%20Blues.mp3"
+},
+"876864163d6e42a294e0fea6": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You Took Advantage Of Me, just now, on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "You Took Advantage Of Me"
+},
+"fe446c76d4cedcc87a4de796": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is The Maids Of Cadiz, from Benny Goodman.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/The%20Maids%20Of%20Cadiz.mp3"
+},
+"fb9d9725699ee801918062b9": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Eight o'clock in the evening. You're listening to The Midnight Jazz Room.",
+"kind": "hour",
+"hour": "20"
+},
+"1b7daa93284b869fb5d579ce": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, At Sundown, by Benny Goodman.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/At%20Sundown.mp3"
+},
+"0ca2fa57142c65c452216e01": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That one was Bye Bye Pretty Baby.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Bye Bye Pretty Baby"
+},
+"7bb2f50c810e161b429f73a5": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, Slipped Disc. That's Benny Goodman.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/Slipped%20Disc.mp3"
+},
+"e1bca10e175fdf06e53666e2": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Benny Goodman with Stompin' At The Savoy.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/Stompin'%20At%20The%20Savoy.mp3"
+},
+"376f43e5eb4614374e5f4959": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That was Behave Yourself, here on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Behave Yourself"
+},
+"ed89162261dca961aa5fd2eb": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Benny Goodman, with You're A Sweetheart.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/You're%20A%20Sweetheart.mp3"
+},
+"98a5b6102e11f4aca95d2500": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to The Lindy Hop Express.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "The Lindy Hop Express"
+},
+"2c95964b5f415dfa5cf9a1e2": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Swingin  Down Lenox Avenue.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Savoy_Swing",
+"url": "/music/WWII_Big_Band/Savoy_Swing/Swingin_%20Down%20Lenox%20Avenue.mp3"
+},
+"6eb68eb61ab4b404df34034d": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Clarinet on Fire.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Savoy_Swing",
+"url": "/music/WWII_Big_Band/Savoy_Swing/Clarinet%20on%20Fire.mp3"
+},
+"62f62f7a84d9bc93c949e297": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's The Ballroom Bounce.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Savoy_Swing",
+"url": "/music/WWII_Big_Band/Savoy_Swing/The%20Ballroom%20Bounce%20(1).mp3"
+},
+"7d3be003d1250067ca1b9c8b": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Well now, that was a lovely stretch. Where shall we go from here? Tommy Dorsey, Glenn Miller, or Count Basie, or anything else on the screen. Or I can keep things just as they are.",
+"kind": "ask"
+},
+"135f10bed6b318ddeba8b443": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Well, I'll choose for us. Here's some Tommy Dorsey.",
+"kind": "auto",
+"category": "WWII_Big_Band/Tommy_Dorsey"
+},
+"553655c6d34045a1e9aa01e6": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, Well Git It, by All Star Alumni Orchestra; Bobby Byrne.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Tommy_Dorsey",
+"url": "/music/WWII_Big_Band/Tommy_Dorsey/Well%20Git%20It.mp3"
+},
+"99f78c184b1928186fc3dc4d": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's All Star Alumni Orchestra; Bobby Byrne with Contrasts.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Tommy_Dorsey",
+"url": "/music/WWII_Big_Band/Tommy_Dorsey/Contrasts.mp3"
+},
+"25e6f9ca9c4a36809cd203d2": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's I Understand, from All Star Alumni Orchestra; Bobby Byrne.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Tommy_Dorsey",
+"url": "/music/WWII_Big_Band/Tommy_Dorsey/I%20Understand.mp3"
+},
+"ede541901aea3d82ba7ea712": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That one was So Rare.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "So Rare"
+},
+"915c3f9bdc28b0d4fa061d49": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, Boogie Woogie. That's All Star Alumni Orchestra; Bobby Byrne.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Tommy_Dorsey",
+"url": "/music/WWII_Big_Band/Tommy_Dorsey/Boogie%20Woogie.mp3"
+},
+"33092207c75a121e9697c684": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "The time is nine o'clock in the evening. This is The Midnight Jazz Room.",
+"kind": "hour",
+"hour": "21"
+},
+"bee29cf130d06005834269e3": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's All Star Alumni Orchestra; Bobby Byrne with I'm Gettin' Sentimental Over You.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Tommy_Dorsey",
+"url": "/music/WWII_Big_Band/Tommy_Dorsey/I'm%20Gettin'%20Sentimental%20Over%20You.mp3"
+},
+"2008bfa44bec5ebcf2d18131": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to Song Of India.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Song Of India"
+},
+"a783ade62735941c5f968a9f": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, Marie, by All Star Alumni Orchestra; Bobby Byrne.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Tommy_Dorsey",
+"url": "/music/WWII_Big_Band/Tommy_Dorsey/Marie.mp3"
+},
+"33777362a2509e9cda56bc5c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Tell me, what would you like to hear next? I could do Moonlight Orchestra, Victory Swing, or Kansas City Swing. Your choice, friend.",
+"kind": "ask"
+},
+"169056533acf02786259d664": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, (There'll Be Bluebirds Over) The White Cliffs of Dover. That's Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/The%20White%20Cliffs%20of%20Dover.mp3"
+},
+"36dc0882fdd465001b2c75b8": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That's a fine set behind us. Now, what suits your mood? Frank Sinatra, Bing Crosby, or Rod Stewart, or anything on the screen. Take your time.",
+"kind": "ask"
+},
+"68fc703f69271519fcf77d81": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Ah, Bing Crosby. Good choice. Here we go.",
+"kind": "chosen",
+"category": "Christmas/Bing Crosby"
+},
+"c4e6fd88a637e38984507c33": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Bing Crosby with White World Of Winter.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/White%20World%20Of%20Winter.mp3"
+},
+"7742da576c2785887a1c5c5e": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, How Lovely Is Christmas, by Bing Crosby.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/How%20Lovely%20Is%20Christmas.mp3"
+},
+"2ee2abad6a83c6488f465b31": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That was Away In A Manger, here on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Away In A Manger"
+},
+"c7582a207f3f028ecfa33d40": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Bing Crosby & Kathryn Crosby with Christmas Island.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/Christmas%20Island.mp3"
+},
+"e63fb1e75fb01c928f54a9dc": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is The Secret Of Christmas, from Bing Crosby.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/The%20Secret%20Of%20Christmas.mp3"
+},
+"1424ec53d5793381cac075cc": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, Peace On Earth / Little Drummer Boy. That's Bing Crosby & David Bowie.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/Peace%20On%20Earth%20-%20Little%20Drummer%20Boy.mp3"
+},
+"ce7bbf9cbb5e0065f16bed31": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Bing Crosby with The Night Before Christmas.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/The%20Night%20Before%20Christmas.mp3"
+},
+"95c615440a31b7fcaaaf28a8": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to Marshmallow World.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Marshmallow World"
+},
+"42c73642bb57a214833553d9": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, Let It Snow! Let It Snow! Let It Snow!, by Bing Crosby.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/Let%20It%20Snow!%20Let%20It%20Snow!%20Let%20It%20Snow!.mp3"
+},
+"c03fbff6cb7ea8f46ba7ee14": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, Just What I Wanted For Christmas. That's Bing Crosby.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/Just%20What%20I%20Wanted%20For%20Christmas.mp3"
+},
+"e1afa8f56e78c73703497625": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "We've had some beautiful music tonight. What are you in the mood for next? Perhaps Rod Stewart, or Frank Sinatra. Or just tell me what you see on the screen.",
+"kind": "ask"
+},
+"29cba511286baac90986f04e": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's It Came Upon The Midnight Clear, from Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/It%20Came%20Upon%20The%20Midnight%20Clear.mp3"
+},
+"fe719a7e1b970569f76331b4": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Frank Sinatra, friend. Let me set that up for you.",
+"kind": "chosen",
+"category": "Christmas/Frank Sinatra"
+},
+"0aec7f289245d636a974b1bb": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is Silent Night, Holy Night, from Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Silent%20Night,%20Holy%20Night.mp3"
+},
+"1a77a0ba81d141e508189533": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, Ave Maria. That's Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Ave%20Maria.mp3"
+},
+"9c86b30e47949231705b50d4": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Frank Sinatra with Winter Wonderland.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Winter%20Wonderland.mp3"
+},
+"f1e8136c26ec4c7032b4c6a5": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is Jingle Bells, from Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Jingle%20Bells.mp3"
+},
+"53f2395d9b439745876112f4": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That was Medley: O, Little Town Of Bethlehem/Joy To The World/White Christmas, here on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Medley: O, Little Town Of Bethlehem/Joy To The World/White Christmas"
+},
+"b760e1e1c515aa13935a42e7": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Let It Snow! Let It Snow! Let It Snow!, from the album Christmas Songs By Sinatra, by Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Let%20It%20Snow!%20Let%20It%20Snow!%20Let%20It%20Snow!.mp3"
+},
+"8846d12569490bdedd5954c3": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That one was Adeste Fideles (O Come, All Ye Faithful).",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Adeste Fideles (O Come, All Ye Faithful)"
+},
+"fb688787a967a1c74f2401c5": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is White Christmas, from Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/White%20Christmas.mp3"
+},
+"d04c3d8ad77c162b85c0825a": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to Have Yourself A Merry Little Christmas.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Have Yourself A Merry Little Christmas"
+},
+"839eac1497de60102c1fce02": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "The Lord's Prayer, from Christmas Songs By Sinatra. That's Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/The%20Lord's%20Prayer.mp3"
+},
+"76c5d1b1073a919ca93a124e": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Well now, that was a lovely stretch. Where shall we go from here? Rod Stewart, or Bing Crosby, or anything else on the screen. Or I can keep things just as they are.",
+"kind": "ask"
+},
+"dd8dfce700091465ab4fef0f": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Red-Suited Super Man.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Rod Stewart",
+"url": "/music/Christmas/Rod%20Stewart/red-suited%20super%20man.mp3"
+},
+"fa8e02e5e731d679dbd2b58c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Quiet night? Then let me take the wheel. Some Rod Stewart, coming up.",
+"kind": "auto",
+"category": "Christmas/Rod Stewart"
+},
+"6669a58b2008bd759c2de4b3": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's When You Wish Upon a Star.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Rod Stewart",
+"url": "/music/Christmas/Rod%20Stewart/when%20you%20wish%20upon%20a%20star.mp3"
+},
+"39394c4893f3a8eeb743951f": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That was What Child Is This (bonus track), here on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "What Child Is This (bonus track)"
+},
+"51fa6f9c448b27608c38b387": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's We Three Kings (Duet with Mary J. Blige).",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Rod Stewart",
+"url": "/music/Christmas/Rod%20Stewart/we%20three%20kings%20(duet%20with%20mary%20j.%20blige).mp3"
+},
+"bb8b3e598baa309b681fdb54": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to Winter Wonderland (Duet with Michael Bubl\u00e9).",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Winter Wonderland (Duet with Michael Bubl\u00e9)"
+},
+"cfd0dd0351940234264fb0d7": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Let It Snow! Let It Snow! Let It Snow!.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Rod Stewart",
+"url": "/music/Christmas/Rod%20Stewart/let%20it%20snow!%20let%20it%20snow!%20let%20it%20snow!.mp3"
+},
+"ae628a9cec36a346a6ed7057": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That one was Silver Bells (bonus track).",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Silver Bells (bonus track)"
+},
+"2428045b2bb121fa4d013f7c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's The Christmas Song (Chestnuts Roasting on an Open Fire) (bonus track).",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Rod Stewart",
+"url": "/music/Christmas/Rod%20Stewart/the%20christmas%20song%20(chestnuts%20roasting%20on%20an%20open%20fire)%20(bonus%20track).mp3"
+},
+"14e9b1f14d0da29ffcea7cfd": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "So, where to next? I have Bing Crosby, or Frank Sinatra, and plenty more on the screen. Or say the word, and I'll stay right here.",
+"kind": "ask"
+},
+"8d2476521d59bf88e038d6c9": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Bing Crosby it is. Let's go.",
+"kind": "chosen",
+"category": "Christmas/Bing Crosby"
+},
+"a3d39683961db87066f8a429": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, Good King Wenceslas. That's Bing Crosby.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/Good%20King%20Wenceslas.mp3"
+},
+"b5bf94c8839d17d6a86ce346": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, Joy To The World, by Bing Crosby.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/Joy%20To%20The%20World.mp3"
+},
+"0697111a1820224fbcad987c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Bing Crosby, with The Secret Of Christmas.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/The%20Secret%20Of%20Christmas.mp3"
+},
+"36e378023c27b3ae962e2d9a": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Christmas Star, just now, on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Christmas Star"
+},
+"ff06d695b98e1a0b79171171": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Let It Snow! Let It Snow! Let It Snow!, from Bing Crosby.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/Let%20It%20Snow!%20Let%20It%20Snow!%20Let%20It%20Snow!.mp3"
+},
+"b4b5ce75e6766aa48cdef0d2": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to White Christmas.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "White Christmas"
+},
+"835151699646509842d7061c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Bing Crosby & Kathryn Crosby, with Away In A Manger.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/Away%20In%20A%20Manger.mp3"
+},
+"6181bbcdfac76f890f73a99c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Marshmallow World, from Bing Crosby & Ella Fitzgerald.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/Marshmallow%20World.mp3"
+},
+"928f42bcb9b01d852b809a84": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That was Christmas Island.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Christmas Island"
+},
+"6673f5ad6287a7c17ad35e04": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, How Lovely Is Christmas. That's Bing Crosby.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/How%20Lovely%20Is%20Christmas.mp3"
+},
+"a2f0ebc7553699564bc97b42": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Bing Crosby, with O, Little Town Of Bethlehem.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/O,%20Little%20Town%20Of%20Bethlehem.mp3"
+},
+"f5814f97e715980ede02fef5": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Well now, that was a lovely stretch. Where shall we go from here? Rod Stewart, or Frank Sinatra, or anything else on the screen. Or I can keep things just as they are.",
+"kind": "ask"
+},
+"cf1af84afdb5e6780c57a89a": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Silver Bells (bonus track).",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Rod Stewart",
+"url": "/music/Christmas/Rod%20Stewart/silver%20bells%20(bonus%20track).mp3"
+},
+"830247701b405e05ee2762b7": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "I'll surprise you with a little Rod Stewart. I think it suits the hour.",
+"kind": "auto",
+"category": "Christmas/Rod Stewart"
+},
+"15d6464ff18c37ad751df083": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Blue Christmas, just now, on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Blue Christmas"
+},
+"bfa537a3cc900af4ee5a0b29": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's What Are You Doing New Year's Eve? (Duet with Ella Fitzgerald).",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Rod Stewart",
+"url": "/music/Christmas/Rod%20Stewart/what%20are%20you%20doing%20new%20year's%20eve%20(duet%20with%20ella%20fitzgerald).mp3"
+},
+"4a606c9543c9feea12562308": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Winter Wonderland (Duet with Michael Bubl\u00e9).",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Rod Stewart",
+"url": "/music/Christmas/Rod%20Stewart/winter%20wonderland%20(duet%20with%20michael%20buble\u0301).mp3"
+},
+"6656a8f45a4e896b7790ae92": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That was What Child Is This (bonus track).",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "What Child Is This (bonus track)"
+},
+"f0d3c7cadc822b6be1f46cd9": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "So, where to next? I have Count Basie, Moonlight Orchestra, or Tommy Dorsey, and plenty more on the screen. Or say the word, and I'll stay right here.",
+"kind": "ask"
+},
+"d3f5dedb3777e869d937026e": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Glenn Miller. Coming right up.",
+"kind": "chosen",
+"category": "WWII_Big_Band/Glenn_Miller"
+},
+"8e8d15315f19fc250d706e8f": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is Elmer's Tune, from Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Elmer's%20Tune.mp3"
+},
+"1ff4e9de638420b349074f1b": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Glenn Miller and His Orchestra, with American Patrol.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/American%20Patrol.mp3"
+},
+"d43070bd6fdc86daac4692b8": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Glenn Miller and His Orchestra with Don't Sit Under the Apple Tree (With Anyone Else But Me).",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Don't%20Sit%20Under%20the%20Apple%20Tree%20(With%20Anyone%20Else%20But%20Me).mp3"
+},
+"86bd0569017c8c57a4064bc0": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to The Nearness of You (feat. Ray Eberle).",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "The Nearness of You (feat. Ray Eberle)"
+},
+"f34044c78bec83c591e0311f": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Moonlight Serenade, from Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Moonlight%20Serenade.mp3"
+},
+"ea72cbae1582a312c29530f6": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That was Star Dust.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Star Dust"
+},
+"87e4c001302ef0187abcab11": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Glenn Miller and His Orchestra, with I Dreamt I Dwelt in Harlem.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/I%20Dreamt%20I%20Dwelt%20in%20Harlem.mp3"
+},
+"2f4083fa12bf0f75b5dcf5b7": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That one was In The Mood.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "In The Mood"
+},
+"fcb15d3f4d90cd75ef35b81f": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Glenn Miller and His Orchestra with We Can Live on Love.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/We%20Can%20Live%20on%20Love.mp3"
+},
+"1f316586706e27d6155da1ee": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is Danny Boy, from Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Danny%20Boy.mp3"
+},
+"3e46244390f0d3984357dd60": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, Pennsylvania 6-5000. That's Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Pennsylvania%206-5000.mp3"
+},
+"bab7294adb129da809d824a9": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That was The Lady's In Love with You.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "The Lady's In Love with You"
+},
+"bcb88f3bb95d896f6543a902": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is Runnin' Wild, from Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Runnin'%20Wild.mp3"
+},
+"09e3f3cd8db2c3d1f5367d1d": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Seven o'clock in the evening. You're listening to The Midnight Jazz Room.",
+"kind": "hour",
+"hour": "19"
+},
+"f578e2322e191322a39c234f": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, Moonlight Cocktail. That's Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Moonlight%20Cocktail.mp3"
+},
+"c4cd886b38c2263b2a5c392a": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "(I've Got A Gal In) Kalamazoo (From \"Orchestra Wives\"), just now, on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "(I've Got A Gal In) Kalamazoo (From \"Orchestra Wives\")"
+},
+"3dbc0755e77d2d8512f9b8ea": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's A Nightingale Sang in Berkeley Square, from Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/A%20Nightingale%20Sang%20in%20Berkeley%20Square.mp3"
+},
+"3cb51d2efa66589d82189faf": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to Rhapsody in Blue.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Rhapsody in Blue"
+},
+"014498f3938c3a3e631302cd": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is The Woodpecker Song, from Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/The%20Woodpecker%20Song.mp3"
+},
+"054366aba8fd98faec19d428": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Well now, that was a lovely stretch. Where shall we go from here? Kansas City Swing, Moonlight Orchestra, or Tommy Dorsey, or anything else on the screen. Or I can keep things just as they are.",
+"kind": "ask"
+},
+"452c16a8e70cd073f6fb4830": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, 'S Wonderful. That's Benny Goodman.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/'S%20Wonderful.mp3"
+},
+"c34b86bac1a74fdfee9321a5": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is Moonglow, from Benny Goodman.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/Moonglow.mp3"
+},
+"683eb208df3eeecae12192af": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Benny Goodman with The World Is Waiting For The Sunrise.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/The%20World%20Is%20Waiting%20For%20The%20Sunrise.mp3"
+},
+"4ede1804272a65c5a03fa27c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That was I'm In A Cryin' Mood.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "I'm In A Cryin' Mood"
+},
+"9e313cedc837d953ed2460cc": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, I Must Have That Man, by Benny Goodman.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Benny_Goodman",
+"url": "/music/WWII_Big_Band/Benny_Goodman/I%20Must%20Have%20That%20Man.mp3"
+},
+"df40f3f68807e3d88400a6bd": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Glenn Miller and His Orchestra, with Runnin' Wild.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Runnin'%20Wild.mp3"
+},
+"4054fd2e98b62e16daf1a076": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That one was The Nearness of You (feat. Ray Eberle).",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "The Nearness of You (feat. Ray Eberle)"
+},
+"7cdbef78e3cfb40906434c31": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to (There'll Be Bluebirds Over) The White Cliffs of Dover.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "(There'll Be Bluebirds Over) The White Cliffs of Dover"
+},
+"daea99fdeb1e21e66915b064": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, We Can Live on Love. That's Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/We%20Can%20Live%20on%20Love.mp3"
+},
+"40214b9357da58e2ff2a2392": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "The time is six o'clock in the evening. This is The Midnight Jazz Room.",
+"kind": "hour",
+"hour": "18"
+},
+"afa8287cec011e1d9107d7f1": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That was Chattanooga Choo Choo.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Chattanooga Choo Choo"
+},
+"06d798875a36a831dffd50e1": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Glenn Miller and His Orchestra, with Don't Sit Under the Apple Tree (With Anyone Else But Me).",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/Don't%20Sit%20Under%20the%20Apple%20Tree%20(With%20Anyone%20Else%20But%20Me).mp3"
+},
+"ec20092fbadfaa9cb9176ec9": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, You and I, by Glenn Miller and His Orchestra.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Glenn_Miller",
+"url": "/music/WWII_Big_Band/Glenn_Miller/You%20and%20I.mp3"
+},
+"794cf765981b06edb1487091": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to Perfidia.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Perfidia"
+},
+"55720b0ebb62eab1df753942": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's All Star Alumni Orchestra; Bobby Byrne with Boogie Woogie.",
+"kind": "intro",
+"piece": "core",
+"category": "WWII_Big_Band/Tommy_Dorsey",
+"url": "/music/WWII_Big_Band/Tommy_Dorsey/Boogie%20Woogie.mp3"
+},
+"631ea91bbee9899ac7f2cf1d": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That's a fine set behind us. Now, what suits your mood? Glenn Miller, Benny Goodman, or Kansas City Swing, or anything on the screen. Take your time.",
+"kind": "ask"
+},
+"4a93d4788ba41438b66083a7": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Now that sounds like a fine idea. Frank Sinatra, coming your way.",
+"kind": "chosen",
+"category": "Christmas/Frank Sinatra"
+},
+"c468f7966d1829c259ada4ec": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is Let It Snow! Let It Snow! Let It Snow!, from Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Let%20It%20Snow!%20Let%20It%20Snow!%20Let%20It%20Snow!.mp3"
+},
+"0c13287aee1b912a9c8ffd21": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, Medley: O, Little Town Of Bethlehem/Joy To The World/White Christmas. That's Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Medley%20O,%20Little%20Town%20Of%20BethlehemJoy%20To%20The%20WorldWhite%20Christmas.mp3"
+},
+"5299938f795b88e09446a26a": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, Silent Night, Holy Night, by Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Silent%20Night,%20Holy%20Night.mp3"
+},
+"4ad81b7aebf74793e6b07485": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's You Don't Know What You Mean to Me, from the album I Thank You, by Sam & Dave.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Everybody%20got%20to%20believe%20in%20somebody.mp3"
+},
+"806a785e16219a75a514e64b": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's White Christmas, from Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/White%20Christmas.mp3"
+},
+"01a29ea79ccf8d2d9410bc3b": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Winter Wonderland, from the album Christmas Songs By Sinatra, by Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Winter%20Wonderland.mp3"
+},
+"41331206f7e9f70dd2519e2e": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Frank Sinatra, with Have Yourself A Merry Little Christmas.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Have%20Yourself%20A%20Merry%20Little%20Christmas.mp3"
+},
+"21d426295ca900ae2f3756fb": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That one was O Little Town Of Bethlehem.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "O Little Town Of Bethlehem"
+},
+"48f368dd1058c172884533ec": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Jingle Bells, from the album Christmas Songs By Sinatra, by Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Jingle%20Bells.mp3"
+},
+"a89184e7fdde68ccfcb95d7c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "So, where to next? I have Bing Crosby, or Rod Stewart, and plenty more on the screen. Or say the word, and I'll stay right here.",
+"kind": "ask"
+},
+"ebb60be73293fcbaf6d0f6d8": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Bing Crosby & Kathryn Crosby, with Christmas Island.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/Christmas%20Island.mp3"
+},
+"095d36e5e6f59f7dacaeb672": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Well, I'll choose for us. Here's some Bing Crosby.",
+"kind": "auto",
+"category": "Christmas/Bing Crosby"
+},
+"df1a09470f23b8f305bdb109": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to How Lovely Is Christmas.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "How Lovely Is Christmas"
+},
+"f296f0fbe2afd6ab66dd02db": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Peace On Earth / Little Drummer Boy, from Bing Crosby & David Bowie.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/Peace%20On%20Earth%20-%20Little%20Drummer%20Boy.mp3"
+},
+"66040ddcd22cbc44c99afeb7": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, Let It Snow! Let It Snow! Let It Snow!. That's Bing Crosby.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/Let%20It%20Snow!%20Let%20It%20Snow!%20Let%20It%20Snow!.mp3"
+},
+"a60cb0bf7d093d81bb33239c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Joy To The World, from Bing Crosby.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/Joy%20To%20The%20World.mp3"
+},
+"68afa569cab4361d17d5538d": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Bing Crosby, with White World Of Winter.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/White%20World%20Of%20Winter.mp3"
+},
+"6680b72df625c7259ddd963f": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "The Night Before Christmas, just now, on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "The Night Before Christmas"
+},
+"8265daa0fb1efbe63cee353c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Next, O, Little Town Of Bethlehem. That's Bing Crosby.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/O,%20Little%20Town%20Of%20Bethlehem.mp3"
+},
+"430f2f83a6da4fd9a5a985dd": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That one was Just What I Wanted For Christmas.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Just What I Wanted For Christmas"
+},
+"32ba6bb92692337636f2fcff": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Bing Crosby & Ella Fitzgerald with Marshmallow World.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Bing Crosby",
+"url": "/music/Christmas/Bing%20Crosby/Marshmallow%20World.mp3"
 }
 }
