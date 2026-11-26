@@ -5733,5 +5733,167 @@
 "piece": "core",
 "category": "Christmas/Bing Crosby",
 "url": "/music/Christmas/Bing%20Crosby/Marshmallow%20World.mp3"
+},
+"0760bbf8a24751137ea06d11": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Tell me, what would you like to hear next? I could do Frank Sinatra, or Bing Crosby. Your choice, friend.",
+"kind": "ask"
+},
+"19518d6919a92b80ad614062": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Frank Sinatra it is. Let's go.",
+"kind": "chosen",
+"category": "Christmas/Frank Sinatra"
+},
+"0cd187023e67aeaa326194c3": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Christmas Dreaming (A Little Early This Year), from the album Christmas Songs By Sinatra, by Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Christmas%20Dreaming%20(A%20Little%20Early%20This%20Year).mp3"
+},
+"132c509d7b4dcf7f8e3d5756": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Frank Sinatra, with Let It Snow! Let It Snow! Let It Snow!.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Let%20It%20Snow!%20Let%20It%20Snow!%20Let%20It%20Snow!.mp3"
+},
+"632c022cdc6100e69a3b7903": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to Santa Claus Is Coming To Town.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Santa Claus Is Coming To Town"
+},
+"c81849a63b9b1a2a48de6d27": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, Jingle Bells, by Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Jingle%20Bells.mp3"
+},
+"d5e2a0438d97cf78e551d82e": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is The Lord's Prayer, from Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/The%20Lord's%20Prayer.mp3"
+},
+"6fc2be74ab73ba21090b1cbc": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Medley: O, Little Town Of Bethlehem/Joy To The World/White Christmas, just now, on The Midnight Jazz Room.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Medley: O, Little Town Of Bethlehem/Joy To The World/White Christmas"
+},
+"24923c36fe45dda6ee9b6571": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Silent Night, Holy Night, from the album Christmas Songs By Sinatra, by Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Silent%20Night,%20Holy%20Night.mp3"
+},
+"e00aa1107327ae28c314fa03": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Winter Wonderland, from Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Winter%20Wonderland.mp3"
+},
+"900fab57cf8a19384a43e7e3": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "This is You Don't Know What You Mean to Me, from Sam & Dave.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/Everybody%20got%20to%20believe%20in%20somebody.mp3"
+},
+"f2e20a25b2d0264ddade82bd": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Up next, White Christmas, by Frank Sinatra.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Frank Sinatra",
+"url": "/music/Christmas/Frank%20Sinatra/White%20Christmas.mp3"
+},
+"28cab11bb5cfbae05e073175": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Well now, that was a lovely stretch. Where shall we go from here? Bing Crosby, or Rod Stewart, or anything else on the screen. Or I can keep things just as they are.",
+"kind": "ask"
+},
+"ec68a259302df3f8fb8a73d8": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Not a word? That's all right. I have just the thing, some Rod Stewart.",
+"kind": "auto",
+"category": "Christmas/Rod Stewart"
+},
+"14d05f2f24edb7eef9dbd0d0": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That one was Let It Snow! Let It Snow! Let It Snow!.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Let It Snow! Let It Snow! Let It Snow!"
+},
+"a7930f38f2c8609ea313eda8": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Silent Night.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Rod Stewart",
+"url": "/music/Christmas/Rod%20Stewart/silent%20night.mp3"
+},
+"a8d5b615c1ad81acc2cde4f9": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "You've been listening to Blue Christmas.",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "Blue Christmas"
+},
+"2ce95172f5dcbfa848ba9c5a": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "That one was What Are You Doing New Year's Eve? (Duet with Ella Fitzgerald).",
+"kind": "intro_lead",
+"piece": "lead",
+"prev": "What Are You Doing New Year's Eve? (Duet with Ella Fitzgerald)"
+},
+"a8ea3f01ba8a12776bbddb45": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "Here's Santa Claus Is Coming to Town.",
+"kind": "intro",
+"piece": "core",
+"category": "Christmas/Rod Stewart",
+"url": "/music/Christmas/Rod%20Stewart/santa%20claus%20is%20coming%20to%20town.mp3"
+},
+"71eb10fef1b7bbd14beae94c": {
+"voice": "wDsL4jrWvw6jY8gyV5Fi",
+"model": "eleven_v4",
+"text": "So, where to next? I have Frank Sinatra, or Bing Crosby, and plenty more on the screen. Or say the word, and I'll stay right here.",
+"kind": "ask"
 }
 }
